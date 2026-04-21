@@ -26,7 +26,7 @@ RenderSettings:
   m_AmbientIntensity: 1
   m_AmbientMode: 0
   m_SubtractiveShadowColor: {r: 0.42, g: 0.478, b: 0.627, a: 1}
-  m_SkyboxMaterial: {fileID: 10304, guid: 0000000000000000f000000000000000, type: 0}
+  m_SkyboxMaterial: {fileID: 2100000, guid: d78eb66ff53a34c469df9824ae39703c, type: 2}
   m_HaloStrength: 0.5
   m_FlareStrength: 1
   m_FlareFadeSpeed: 3
@@ -605,10 +605,6 @@ PrefabInstance:
     - target: {fileID: 4683535365510841793, guid: 1f0ff5fecb1f2ca4fa66f8016b36e663, type: 3}
       propertyPath: m_Name
       value: Player rockt
-      objectReference: {fileID: 0}
-    - target: {fileID: 8697549156755526513, guid: 1f0ff5fecb1f2ca4fa66f8016b36e663, type: 3}
-      propertyPath: waitSecond
-      value: 2
       objectReference: {fileID: 0}
     - target: {fileID: 9045783377096886971, guid: 1f0ff5fecb1f2ca4fa66f8016b36e663, type: 3}
       propertyPath: m_LocalPosition.x
